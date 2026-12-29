@@ -1,0 +1,51 @@
+{
+ "brand": "../../brand.json",
+ "look": "grid",
+ "scenes": [
+  {
+   "type": "prompt",
+   "say": "Stop [mistake].",
+   "lines": [
+    "Stop",
+    "[doing this]",
+    "*[mistake]*"
+   ],
+   "prompt": "[what they type or say]",
+   "art": "phone"
+  },
+  {
+   "type": "same",
+   "say": "It does not work, because [reason]. So [what goes wrong].",
+   "heading": "So it *[fails]*",
+   "note": "[what they end up with]",
+   "art": "stop"
+  },
+  {
+   "type": "list",
+   "say": "Do three things instead. [One]. [Two]. [Three].",
+   "heading": "Do *3 things*",
+   "items": [
+    "[One]",
+    "[Two]",
+    "[Three]"
+   ],
+   "art": "bulb"
+  },
+  {
+   "type": "compare",
+   "say": "Now [the difference].",
+   "leftNote": "Before",
+   "left": "[old way]",
+   "rightNote": "After",
+   "right": "[new way]",
+   "art": "coins"
+  },
+  {
+   "type": "cta",
+   "say": "Comment [WORD] and I'll send you [free thing].",
+   "word": "[WORD]",
+   "after": "and I'll send you [free thing]",
+   "art": "chat"
+  }
+ ]
+}
